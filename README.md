@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/engineering-journal-banner.jpeg"
+  <img src="assets/Gemini_Generated_Image_fb97191f28426443.jpeg"
        width="100%"
        alt="Abderrahmen Hachicha — AI & Big Data Engineering Student">
 </p>
