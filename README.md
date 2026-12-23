@@ -24,27 +24,6 @@ My focus goes beyond developing AI models. I'm interested in the engineering beh
 - Data Engineering & Backend Systems
 
 ---
-## `CERTIFICATIONS`
-
-- **NVIDIA** — Building LLM Applications With Prompt Engineering
-- **NVIDIA** — Fundamentals of Deep Learning
-- **NVIDIA** — Evaluation and Light Customization of Large Language Models
-- **IBM** — Build RAG Applications: Get Started
-- **IBM** — Python for Data Science, AI & Development
-- **ScrumStudy** — Scrum Fundamentals Certified (SFC)
-
----
-
-## `LEADERSHIP & COMMUNITY`
-
-**IEEE Computer Society SBC — ISIMS**
-
-- Vice Chair & Treasurer
-- Leadership and organization of technical initiatives and student events.
-- Sponsorship and community engagement.
-
----
-
 ## `TECHNOLOGY`
 
 **AI & Machine Learning**
@@ -75,6 +54,28 @@ My focus goes beyond developing AI models. I'm interested in the engineering beh
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
+
+---
+
+## `CERTIFICATIONS`
+
+- **NVIDIA** — Building LLM Applications With Prompt Engineering
+- **NVIDIA** — Fundamentals of Deep Learning
+- **NVIDIA** — Evaluation and Light Customization of Large Language Models
+- **IBM** — Build RAG Applications: Get Started
+- **IBM** — Python for Data Science, AI & Development
+- **ScrumStudy** — Scrum Fundamentals Certified (SFC)
+
+---
+
+## `LEADERSHIP & COMMUNITY`
+
+**IEEE Computer Society SBC — ISIMS**
+
+- Vice Chair & Treasurer
+- Leadership and organization of technical initiatives and student events.
+- Sponsorship and community engagement.
+
 
 ---
 
